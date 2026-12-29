@@ -1,0 +1,18 @@
+{
+  "name": "mole-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Consent-based family location sharing backend for Mole_App",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
